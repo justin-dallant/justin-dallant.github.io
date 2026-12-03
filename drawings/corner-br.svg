@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 130.5 130.5"
+   width="130.5"
+   height="130.5"
+   version="1.1"
+   id="svg5963"
+   sodipodi:docname="corner-br.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs5967" />
+  <sodipodi:namedview
+     id="namedview5965"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     showguides="false"
+     inkscape:zoom="3.1072797"
+     inkscape:cx="28.964242"
+     inkscape:cy="92.846486"
+     inkscape:window-width="1854"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5963" />
+  <style
+     id="style5955">.bluefill{fill:#4fafd6}.blueline{fill:#4b4bca}@media (prefers-color-scheme:dark){.bluefill{fill:#3d8fb3}.blueline{fill:#8c96ff}}</style>
+  <g
+     fill-rule="evenodd"
+     id="g5961">
+    <path
+       class="bluefill"
+       d="M8.2 122.3L5 119.2 5 95L5 70.8 8.2 67.7L11.3 64.5 37.1 64.5L62.9 64.5 63.1 58.3C63.3 54.9 63.3 43 63.1 32L62.8 12 66.1 8.7L69.3 5.5 94 5.5L118.7 5.5 121.8 8.7L125 11.8 125 29C125 38.5 125.2 62.6 125.3 82.6L125.7 119 122.4 122.3L119.2 125.5 65.2 125.5L11.3 125.5 8.2 122.3Z"
+       id="path5957" />
+    <path
+       class="blueline"
+       d="M 61.8,127.5 C 31,127.4 5.4,127.1 5.1,126.8 3.1,125.5 3,124.1 3,94 V 64.9 C 3.015312,63.768113 4.4821181,62.088491 5.9,62 H 32.7 C 56.3,62 59.5,61.9 60.2,61.2 60.9,60.5 61,57.4 61,34.3 61,20 61.2,7.4 61.5,6.3 61.7,5.2 62.3,4 62.8,3.6 64,2.8 123.3,2.7 125.1,3.5 c 3.1,1.4 2.9,-2.1 2.9,61 0,56.7 0,57.6 -1,59.5 -1.4,2.7 -2.8,3.5 -6.3,3.7 -1.6,0 -28.2,0 -58.9,-0.2 z m 58,-7.9 c 0.8,-0.8 0.8,-3.1 0.5,-37.1 C 120.1,62.6 120,38.6 120,29.2 120,14.3 119.9,12 119.2,11.3 118.5,10.6 115.5,10.5 94,10.5 c -22.5,0 -24.5,0.1 -25.3,0.9 -0.8,0.8 -0.8,2.4 -0.6,21.6 0.1,11.4 0.1,23.8 -0.1,27.4 -0.2,6.6 -0.3,6.7 -1.7,7.9 l -1.4,1.2 H 38.3 c -23.6,0 -26.8,0.1 -27.5,0.8 -1.2,1.2 -1.2,48.2 0,49.4 0.7,0.7 6.3,0.8 54.5,0.8 50.2,0 53.7,-0.1 54.5,-0.9 z"
+       id="path5959"
+       sodipodi:nodetypes="ccsccssscccscccscssssccscsssss" />
+  </g>
+</svg>

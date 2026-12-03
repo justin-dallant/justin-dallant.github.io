@@ -1,163 +1,217 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>Justin Dallant</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  margin: 0;
-  background-color: rgb(35,37,46);
-}
-
-
-.row {  
-  display: flex;
-  flex-wrap: wrap;
-}
-
-.leftcol {
-  flex: 30%;
-  background-color: rgb(39,41,52);
-  color: white;
-  padding: 20px;
-}
-
-.rightcol {   
-  flex: 70%;
-  background-color: rgb(35,37,46);
-  color: white;
-  padding: 20px;
-}
-
-@media screen and (max-width: 700px) {
-  .row {   
-    flex-direction: column;
-  }
-}
-
-a:link {
-  color: #98c5ff;
-  background-color: transparent;
-  text-decoration: none;
-}
-
-a:visited {
-  color: #98c5ff;
-  background-color: transparent;
-  text-decoration: none;
-}
-
-a:hover {
-  background-color: transparent;
-  text-decoration: underline;
-}
-
-a:active {
-  background-color: transparent;
-  text-decoration: underline;
-}
-
-</style>
+<title>Justin Dallant</title>
+<link rel="preload" href="fonts/Justin-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-
-<div class="row">
-  <div class="leftcol">
-    <h2 style="text-align:center">Justin Dallant
-         <a href="https://dblp.org/pid/259/1483.html"><img src="resources/dblp-icon.png" alt="DBLP Icon" style="width:24px; position: relative; top: 4px"></a>
-         <a href="https://orcid.org/0000-0001-5539-9037"><img src="resources/orcid-icon.png" alt="ORCID logo" style="width:24px; position: relative; top: 4px"></a>
-        </h2>
-    <p style="text-align:center">firstname.lastname[at]tu-dresden.de</p>
-    <div style="text-align: center;">
-    <img src="resources/meee.jpg" alt="Picture of me" style="width:75%; max-width:400px; padding: 2%; text-align:center">
-    </div>
-    <h4>Postdoctoral researcher, Chair of Algorithmics, TU Dresden</h4>
-    
-    <h3>Interests</h3>
-     <ul>
-      <li> Discrete and Computational Geometry </li>
-      <li> Algorithms </li>
-      <li> Data Structures </li>
-      <li> Fine-grained Complexity </li>
-    </ul> 
-    
+<!-- ============ HEADER ============ -->
+<header>
+  <img class="photo" src="resources/meee.jpg" alt="Picture of me">
+  <div class="intro">
+    <h1>Justin Dallant</h1>
+    <img class="lines" src="drawings/lines.svg" alt="">
+    <p class="role">Postdoctoral researcher, Chair of Algorithmics, TU Dresden</p>
+    <p class="contact">
+      <span class="email">firstname.lastname[at]tu-dresden.de</span>
+      <a href="https://dblp.org/pid/259/1483.html">DBLP</a>
+      <a href="https://orcid.org/0000-0001-5539-9037">ORCID</a>
+    </p>
   </div>
-  
-  
-  <div class="rightcol">
+</header>
 
 
-      I am a postdoctoral researcher at TU Dresden, part of the <a href="https://www.orchid.inf.tu-dresden.de/index.en/">Chair of Algorithmics</a>, headed by <a href="https://wwwtcs.inf.tu-dresden.de/~kozma/">László Kozma</a>.
-	  
-      <p> From 2024 to 2025, I was a postdoc at Aarhus University. From 2020 to 2024, I did my PhD in computer science at the Université libre de Bruxelles under the supervision of
-          <a href="http://homepages.ulb.ac.be/~jcardin/">Jean Cardinal</a> and
-          <a href="https://john.iacono.web.ulb.be/">John Iacono</a>
-          (funded by the F.N.R.S. with a FRIA grant). I defended my thesis on September 9, 2024.  I studied complexity bounds (both upper and lower) and optimality
-          for geometric algorithms and data structures.
-      </p>
+<main>
 
+<!-- ============ ABOUT ============ -->
+<section class="about">
+  <div>
+  <p>I am a postdoctoral researcher at TU Dresden, part of the <a href="https://www.orchid.inf.tu-dresden.de/index.en/">Chair of Algorithmics</a>, headed by <a href="https://wwwtcs.inf.tu-dresden.de/~kozma/">László Kozma</a>.</p>
 
-      <h2 style="margin-top: 35px; margin-bottom: -3px">Publications</h2>
-	  (last updated: 12.Jul.2026)
-	  
-	  <p><a href="https://arxiv.org/abs/2604.05645">Improved space-time tradeoff for TSP via extremal set systems</a>, with László Kozma. To appear in FOCS 2026.</p>
-
-    <p><a href="https://arxiv.org/abs/2607.04687">(Preprint) Hamilton paths and cycles in flip graphs of (almost-)perfect matchings</a>, with Sofia Brenner, Linda Kleist, Robert Lauff, Torsten Mütze and Torben Schürenberg. 2025.</p>
-	  
-	  <p><a href="https://arxiv.org/abs/2502.20909">(Preprint) Improved Bound on the Number of Pseudoline Arrangements via the Zone Theorem</a>, 2025.</p>
-	  
-	  <p><a href="https://arxiv.org/abs/2509.01096">The Price of Connectivity Augmentation on Planar Graphs</a>, with Hugo Akitaya, Erik Demaine, Michael Kaufmann, Linda Kleist, Frederick Stock, Csaba D Tóth and Torsten Ueckerdt. GD 2025.</p>
-	  
-      <p><a href="https://doi.org/10.4230/LIPIcs.ESA.2024.44">An Optimal Randomized Algorithm for Finding the Saddlepoint</a>, with Frederik Haagensen, Riko Jacob, László Kozma and Sebastian Wild. ESA 2024.</p>
-
-      <p>
-          <a href="https://arxiv.org/abs/2402.13107">An Improved Lower Bound on the Number of Pseudoline Arrangements</a>, with Fernando Cortés Kühnast, Stefan Felsner and Manfred Scheucher. SOCG 2024.<br>
-          <small>
-              <ul style="margin-top:-15px;">
-                  This is a merge of the following two independent submissions:
-                  <li><a href="https://arxiv.org/abs/2402.13923">Justin Dallant -- Improved Lower Bound on the Number of Pseudoline Arrangements</a> </li>
-                  <li><a href="https://arxiv.org/abs/2402.13107v1">Fernando Cortés Kühnast, Stefan Felsner, and Manfred Scheucher -- An Improved Lower Bound on the Number of Pseudoline Arrangements</a></li>
-              </ul>
-          </small>
-      </p>
-      <p><a href="https://doi.org/10.1137/1.9781611977936.20">A General Technique for Searching in Implicit Sets via Function Inversion</a>, with Boris Aronov, Jean Cardinal and John Iacono. SOSA 2024.</p>
-      <p><a href="https://doi.org/10.1137/1.9781611977936.17">Finding the saddlepoint faster than sorting</a>, with Frederik Haagensen, Riko Jacob, László Kozma and Sebastian Wild. SOSA 2024.</p>
-      <p><a href="https://link.springer.com/chapter/10.1007/978-3-031-43587-4_3">The Rectilinear Convex Hull of Line Segments</a>, with Carlos Alegría, Pablo Pérez-Lantero, and Carlos Seara. FCT 2023.</p>
-      <p><a href="https://doi.org/10.4230/LIPIcs.ESA.2022.39">Conditional Lower Bounds for Dynamic Geometric Measure Problems</a>, with John Iacono. ESA 2022.</p>
-      <p><a href="https://doi.org/10.4230/LIPIcs.FUN.2022.13">How Fast Can We Play Tetris Greedily with Rectangular Pieces?</a>, with John Iacono. FUN 2022.</p>
-      <p><a href="https://projects.cs.dal.ca/cccg2021/proceedings/">Approximability of (Simultaneous) Class Cover for Boxes</a>, with Jean Cardinal and John Iacono. CCCG 2021.</p>
-      <p><a href="https://projects.cs.dal.ca/cccg2021/proceedings/">Effciently Stabbing Convex Polygons and Variants of the Hadwiger-Debrunner (p, q)-Theorem</a>, with Patrick Schnider. CCCG 2021.</p>
-      <p><a href="https://doi.org/10.4230/LIPIcs.ESA.2021.24">An Instance-Optimal Algorithm for Bichromatic Rectangular Visibility</a>, with Jean Cardinal and John Iacono. ESA 2021.</p>
-      
-
-
-      <h2 style="margin-top: 35px; margin-bottom: -7px">Teaching</h2>
-      <p>I have been a teaching assistant for the following courses.</p>
-      <ul>
-          <li> Algorithms 2 (INFO-F203) at ULB </li>
-          <li> Programming Languages 2 (INFO-F202) at ULB </li>
-          <li> Software Engineering and Project Management (INFO-F307) at ULB </li>
-          <li> Algorithms and Data Structures at ETHZ </li>
-      </ul>
-
-      <h2 style="margin-top: 35px; margin-bottom: -7px">Education</h2>
-      <ul>
-          <li> <b>PhD in Computer Science, 2020-2024</b>  -- Université libre de Bruxelles (ULB)</li>
-          <li> <b>MSc in Computer Science, 2020</b>  -- ETH Zürich</li>
-          <li> <b>MSc in Engineering, 2020</b>  -- Télecom Paristech</li>
-      </ul>
-
-
+  <p>From 2024 to 2025, I was a postdoc at Aarhus University. From 2020 to 2024, I did my PhD in computer science at the Université libre de Bruxelles under the supervision of
+     <a href="http://homepages.ulb.ac.be/~jcardin/">Jean Cardinal</a> and
+     <a href="https://john.iacono.web.ulb.be/">John Iacono</a>
+     (funded by the F.N.R.S. with a FRIA grant). I defended my thesis on September 9, 2024. I studied complexity bounds (both upper and lower) and optimality
+     for geometric algorithms and data structures.</p>
   </div>
+  <img class="hero" src="drawings/pseudolines.svg" alt="">
+</section>
+
+
+<!-- ============ INTERESTS ============ -->
+<h2>Interests</h2>
+<ul class="interests">
+  <li><img src="drawings/hull.svg" alt="">Discrete and Computational Geometry</li>
+  <li><img src="drawings/gears.svg" alt="">Algorithms</li>
+  <li><img src="drawings/tree.svg" alt="">Data Structures</li>
+  <li><img src="drawings/collinear.svg" alt="">Fine-grained Complexity</li>
+</ul>
+
+
+<!-- ============ PUBLICATIONS ============
+     Two lists: "Selected publications" and "Other publications" (preprints first).
+     One <li> per paper: title link, co-authors, then the venue in <span class="venue">.
+     Journal version (optional): <a class="journal" href="...">journal version: NAME YEAR</a>
+     Award (optional): <span class="award"><img src="drawings/star.svg" alt="">NAME OF THE AWARD</span>
+     A drawing in the margin (optional): <img class="margin" src="drawings/NAME.svg" alt=""> at the start of a <li>. -->
+<h2>Selected publications</h2>
+<p class="updated">last updated: 2.Dec.2026</p>
+
+<ul class="pubs">
+
+  <li><img class="margin" src="drawings/strictsp.svg" alt="">
+      <a href="https://arxiv.org/abs/2607.22312">An Optimal Deterministic Algorithm for Finding a Strict Saddlepoint</a>
+      <span class="venue">To appear in SOSA 2027</span>
+      <span class="award"><img src="drawings/star.svg" alt="">Mihai Pătrașcu Best Paper Award</span></li>
+
+  <li><img class="margin" src="drawings/lattice.svg" alt="">
+      <a href="https://arxiv.org/abs/2604.05645">Improved Space-Time Tradeoff for TSP via Extremal Set Systems</a>
+      with László Kozma.
+      <span class="venue">FOCS 2026</span></li>
+
+  <li><img class="margin" src="drawings/pivot.svg" alt="">
+      <a href="https://doi.org/10.4230/LIPIcs.ESA.2024.44">An Optimal Randomized Algorithm for Finding the Saddlepoint</a>
+      with Frederik Haagensen, Riko Jacob, László Kozma and Sebastian Wild.
+      <span class="venue">ESA 2024</span></li>
+
+  <li><img class="margin" src="drawings/patches.svg" alt="">
+      <a href="https://arxiv.org/abs/2402.13107">An Improved Lower Bound on the Number of Pseudoline Arrangements</a>
+      with Fernando Cortés Kühnast, Stefan Felsner and Manfred Scheucher.
+      <span class="venue">SOCG 2024</span>
+      <div class="note">This is a merge of the following two independent submissions:
+        <ul>
+          <li><a href="https://arxiv.org/abs/2402.13923">Justin Dallant – Improved Lower Bound on the Number of Pseudoline Arrangements</a></li>
+          <li><a href="https://arxiv.org/abs/2402.13107v1">Fernando Cortés Kühnast, Stefan Felsner, and Manfred Scheucher – An Improved Lower Bound on the Number of Pseudoline Arrangements</a></li>
+        </ul>
+      </div></li>
+
+  <li><img class="margin" src="drawings/cycle.svg" alt="">
+      <a href="https://doi.org/10.1137/1.9781611977936.20">A General Technique for Searching in Implicit Sets via Function Inversion</a>
+      with Boris Aronov, Jean Cardinal and John Iacono.
+      <span class="venue">SOSA 2024</span>
+      <a class="journal" href="https://doi.org/10.1007/s00453-026-01385-5">journal version: Algorithmica 2026</a></li>
+
+  <li><img class="margin" src="drawings/graph.svg" alt="">
+      <a href="https://doi.org/10.4230/LIPIcs.ESA.2022.39">Conditional Lower Bounds for Dynamic Geometric Measure Problems</a>
+      with John Iacono.
+      <span class="venue">ESA 2022</span>
+      <a class="journal" href="https://doi.org/10.1145/3727878">journal version: TALG 2025</a></li>
+
+</ul>
+
+
+<h2>Other publications</h2>
+
+<ul class="pubs">
+
+  <li><img class="margin" src="drawings/tour.svg" alt="">
+      <a href="https://arxiv.org/abs/2607.12374">Quantum Space-Time Tradeoffs for TSP and Hypercube Path via Extremal Set Systems</a>
+      <span class="venue">Preprint, 2026</span></li>
+
+  <li><img class="margin" src="drawings/chainpath.svg" alt="">
+      <a href="https://arxiv.org/abs/2607.11311">Optimal Chain Density, Entropy, and Space-Time Tradeoffs for the TSP</a>
+      with Alexandr Andoni, László Kozma and Hantao Yu.
+      <span class="venue">Preprint, 2026</span></li>
+	  
+
+  <li><img class="margin" src="drawings/flip.svg" alt="">
+      <a href="https://arxiv.org/abs/2607.04687">Hamilton Paths and Cycles in Flip Graphs of (Almost-)Perfect Matchings</a>
+      with Sofia Brenner, Linda Kleist, Robert Lauff, Torsten Mütze and Torben Schürenberg.
+      <span class="venue">Preprint, 2026</span></li>
+
+  <li><img class="margin" src="drawings/zone.svg" alt="">
+      <a href="https://arxiv.org/abs/2502.20909">Improved Bound on the Number of Pseudoline Arrangements via the Zone Theorem</a>
+      <span class="venue">Preprint, 2025</span></li>
+
+  <li><img class="margin" src="drawings/augment.svg" alt="">
+      <a href="https://doi.org/10.4230/LIPIcs.GD.2025.23">The Price of Connectivity Augmentation on Planar Graphs</a>
+      with Hugo Akitaya, Erik Demaine, Michael Kaufmann, Linda Kleist, Frederick Stock, Csaba D Tóth and Torsten Ueckerdt.
+      <span class="venue">GD 2025</span></li>
+
+  <li><img class="margin" src="drawings/wolflamb.svg" alt="">
+      <a href="https://doi.org/10.1137/1.9781611977936.17">Finding the saddlepoint faster than sorting</a>
+      with Frederik Haagensen, Riko Jacob, László Kozma and Sebastian Wild.
+      <span class="venue">SOSA 2024</span></li>
+
+  <li><img class="margin" src="drawings/rch.svg" alt="">
+      <a href="https://link.springer.com/chapter/10.1007/978-3-031-43587-4_3">The Rectilinear Convex Hull of Line Segments</a>
+      with Carlos Alegría, Pablo Pérez-Lantero, and Carlos Seara.
+      <span class="venue">FCT 2023</span>
+      <a class="journal" href="https://doi.org/10.1007/s10898-025-01482-9">journal version: J. Global Optim. 2025</a></li>
+
+  <li><img class="margin" src="drawings/tetris.svg" alt="">
+      <a href="https://doi.org/10.4230/LIPIcs.FUN.2022.13">How Fast Can We Play Tetris Greedily with Rectangular Pieces?</a>
+      with John Iacono.
+      <span class="venue">FUN 2022</span>
+      <a class="journal" href="https://doi.org/10.1016/j.tcs.2024.114405">journal version: TCS 2024</a></li>
+
+  <li><img class="margin" src="drawings/classcover.svg" alt="">
+      <a href="https://projects.cs.dal.ca/cccg2021/proceedings/">Approximability of (Simultaneous) Class Cover for Boxes</a>
+      with Jean Cardinal and John Iacono.
+      <span class="venue">CCCG 2021</span></li>
+
+  <li><img class="margin" src="drawings/polygons.svg" alt="">
+      <a href="https://projects.cs.dal.ca/cccg2021/proceedings/">Efficiently Stabbing Convex Polygons and Variants of the Hadwiger-Debrunner (p, q)-Theorem</a>
+      with Patrick Schnider.
+      <span class="venue">CCCG 2021</span>
+      <a class="journal" href="https://doi.org/10.57717/cgt.v1i1.18">journal version: CGT 2022</a></li>
+
+  <li><img class="margin" src="drawings/staircase.svg" alt="">
+      <a href="https://doi.org/10.4230/LIPIcs.ESA.2021.24">An Instance-Optimal Algorithm for Bichromatic Rectangular Visibility</a>
+      with Jean Cardinal and John Iacono.
+      <span class="venue">ESA 2021</span></li>
+
+</ul>
+
+
+<!-- ============ TEACHING & EDUCATION ============
+     Flags: <img class="flag" src="drawings/flag-COUNTRY.svg" alt="COUNTRY"> -->
+<div class="two-columns">
+
+  <section>
+    <h2>Teaching <img class="icon" src="drawings/notes.svg" alt=""></h2>
+    <ul class="places">
+      <li><b>TU Dresden</b> <img class="flag" src="drawings/flag-germany.svg" alt="Germany">
+        <ul>
+          <li>Geometric Optimization Lab <span class="muted">(responsible, current)</span></li>
+          <li>Seminar in Computational Geometry <span class="muted">(responsible)</span></li>
+          <li>Algorithmen und Datenstrukturen 2 <span class="muted">(teaching assistant)</span></li>
+        </ul></li>
+      <li><b>ULB</b> <img class="flag" src="drawings/flag-belgium.svg" alt="Belgium"> <span class="muted">(teaching assistant)</span>
+        <ul>
+          <li>Algorithms 2 (INFO-F203)</li>
+          <li>Programming Languages 2 (INFO-F202)</li>
+          <li>Software Engineering and Project Management (INFO-F307)</li>
+        </ul></li>
+      <li><b>ETH Zürich</b> <img class="flag" src="drawings/flag-switzerland.svg" alt="Switzerland"> <span class="muted">(teaching assistant)</span>
+        <ul>
+          <li>Algorithms and Data Structures</li>
+        </ul></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education <img class="icon" src="drawings/academic-hat.svg" alt=""></h2>
+    <ul>
+      <li><b>PhD in Computer Science, 2020-2024</b><br>Université libre de Bruxelles (ULB) <img class="flag" src="drawings/flag-belgium.svg" alt="Belgium"></li>
+      <li><b>MSc in Computer Science, 2020</b><br>ETH Zürich <img class="flag" src="drawings/flag-switzerland.svg" alt="Switzerland"></li>
+      <li><b>MSc in Engineering, 2020</b><br>Télécom ParisTech <img class="flag" src="drawings/flag-france.svg" alt="France"></li>
+    </ul>
+  </section>
+
 </div>
 
+</main>
+
+
+<footer>
+  <img src="drawings/lines.svg" alt="">
+  <p>See you!</p>
+</footer>
 
 </body>
 </html>
